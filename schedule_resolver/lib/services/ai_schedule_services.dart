@@ -5,7 +5,7 @@ import '../models/schedule_analysis.dart';
 
 class AIScheduleService {
   // ⚠️ PASTE YOUR GROQ API KEY HERE (starts with gsk_)
-  static const String apiKey = 'YOUR_API_KEY_HERE';
+  static const String apiKey = '';
 
   Future<ScheduleAnalysis> analyzeSchedule(List<TaskModel> tasks) async {
     try {
